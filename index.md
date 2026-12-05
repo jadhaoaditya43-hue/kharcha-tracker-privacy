@@ -17,4 +17,4 @@ Kharcha Tracker is a personal expense tracking app designed to help users log da
 - You can sign out of the app at any time or contact us to request deletion of your data.
 
 ## 5. Contact Us
-For support or privacy questions, contact: your-email@example.com
+For support or privacy questions, contact: jadhaoaditya43@gmail.com
